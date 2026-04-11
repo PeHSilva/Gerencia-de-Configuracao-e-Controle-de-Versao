@@ -1,2 +1,2 @@
 # Lista de alunos
-- Nome: Ana Souza | Curso: Engenharia de Software
+- Nome: Ana Souza | Curso: Ciência da Computação
